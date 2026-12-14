@@ -1,0 +1,24 @@
+# Install: pre-commit install
+# Update hook versions: pre-commit autoupdate
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: ['--maxkb=500']
+      - id: check-merge-conflict
+      - id: check-case-conflict
+
+  - repo: local
+    hooks:
+      - id: forbid-personal-data
+        name: Forbid committing real personal data (data/)
+        entry: Files under data/ contain real personal data and must not be committed
+        language: fail
+        files: ^data/

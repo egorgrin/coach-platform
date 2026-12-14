@@ -1,0 +1,21 @@
+{
+  "name": "coach-platform",
+  "scripts": {
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/egorgrin/coach-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/egorgrin/coach-platform/issues"
+  },
+  "homepage": "https://github.com/egorgrin/coach-platform#readme",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  }
+}
